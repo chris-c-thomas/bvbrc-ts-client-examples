@@ -1,0 +1,46 @@
+// src/types/generated.ts
+var DATA_TYPES = [
+  "antibiotics",
+  "bioset",
+  "bioset_result",
+  "enzyme_class_ref",
+  "epitope",
+  "epitope_assay",
+  "experiment",
+  "feature_sequence",
+  "gene_ontology_ref",
+  "genome",
+  "genome_amr",
+  "genome_feature",
+  "genome_sequence",
+  "genome_typing",
+  "id_ref",
+  "misc_niaid_sgc",
+  "pathway",
+  "pathway_ref",
+  "ppi",
+  "protein_family_ref",
+  "protein_feature",
+  "protein_structure",
+  "sequence_feature",
+  "sequence_feature_vt",
+  "serology",
+  "sp_gene",
+  "sp_gene_evidence",
+  "sp_gene_ref",
+  "spike_lineage",
+  "spike_variant",
+  "strain",
+  "structured_assertion",
+  "subsystem",
+  "subsystem_ref",
+  "surveillance",
+  "taxonomy",
+  "transcriptomics_experiment",
+  "transcriptomics_gene",
+  "transcriptomics_sample"
+];
+
+export { DATA_TYPES };
+//# sourceMappingURL=index.js.map
+//# sourceMappingURL=index.js.map
